@@ -1,0 +1,68 @@
+{
+  "source": "../segments/11.mp4",
+  "mask": "../masks/check11.mp4",
+  "roi": [
+    40,
+    194,
+    1000,
+    562
+  ],
+  "start": 109,
+  "frames": 41,
+  "width": 1024,
+  "height": 576,
+  "steps": 6,
+  "seed": 9216,
+  "strategy": "auto",
+  "actors": [
+    {
+      "id": "red",
+      "description": "coral red rounded mascot seated at left",
+      "slot": "blue",
+      "color": "#d55e51",
+      "reference": "../../Character-Refs/sheet_black.png",
+      "ref_crop": [
+        1810,
+        65,
+        450,
+        700
+      ],
+      "layer": 1,
+      "matte_inset": "auto"
+    },
+    {
+      "id": "blue",
+      "description": "powder blue rounded mascot behind the others",
+      "slot": "red",
+      "color": "#77a7c9",
+      "reference": "../../Character-Refs/sheet_black.png",
+      "ref_crop": [
+        460,
+        65,
+        450,
+        700
+      ],
+      "layer": 0,
+      "keyframe": 40,
+      "matte_inset": "auto"
+    },
+    {
+      "id": "yellow",
+      "description": "golden yellow rounded mascot seated on the right",
+      "slot": "green",
+      "color": "#f5ce55",
+      "reference": "../../Character-Refs/sheet_black.png",
+      "ref_crop": [
+        1130,
+        65,
+        450,
+        700
+      ],
+      "layer": 2,
+      "matte_inset": "auto"
+    }
+  ],
+  "prompt": "Fixed frontal programming competition webcam. Preserve the room, desks, balloons and background people. Replace only the marked teammates, preserving gesture timing, soft matte skin, overhead light and shadows. Fully non-human round creatures with glossy green eyes and tiny mouths, no human face, hair, clothes or glasses.",
+  "entry_split": true,
+  "matte_path": "vae"
+}

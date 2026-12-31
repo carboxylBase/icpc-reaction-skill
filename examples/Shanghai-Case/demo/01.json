@@ -1,0 +1,52 @@
+{
+  "source": "../segments/01.mp4",
+  "mask": "../masks/labels01.mkv",
+  "roi": [
+    40,
+    194,
+    1000,
+    562
+  ],
+  "start": 0,
+  "frames": 150,
+  "width": 1024,
+  "height": 576,
+  "steps": 6,
+  "seed": 9216,
+  "strategy": "auto",
+  "actors": [
+    {
+      "id": "blue",
+      "description": "powder blue teammate partially visible at the left edge leaning into view",
+      "slot": "red",
+      "color": "#77a7c9",
+      "reference": "../../Character-Refs/sheet_black.png",
+      "ref_crop": [
+        460,
+        65,
+        450,
+        700
+      ],
+      "layer": 0
+    },
+    {
+      "id": "yellow",
+      "description": "golden yellow upright round mascot in the center foreground",
+      "slot": "green",
+      "color": "#f5ce55",
+      "reference": "../../Character-Refs/sheet_black.png",
+      "ref_crop": [
+        1130,
+        65,
+        450,
+        700
+      ],
+      "layer": 2,
+      "arm_event": {
+        "side": "right",
+        "text": "Near the end the yellow teammate briefly touches the top of its own head once, then lowers the hand."
+      }
+    }
+  ],
+  "prompt": "Fixed frontal programming competition webcam. Preserve the room, desks, balloons and background people. Replace only the marked teammates, preserving gesture timing, soft matte skin, overhead light and shadows. Fully non-human round creatures with glossy green eyes and tiny mouths, no human face, hair, clothes or glasses."
+}
