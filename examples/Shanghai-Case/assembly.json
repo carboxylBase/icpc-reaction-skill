@@ -1,0 +1,60 @@
+{
+  "master": "master.mp4",
+  "roi": [
+    40,
+    194,
+    1000,
+    562
+  ],
+  "fade_intervals": 14,
+  "clips": [
+    {
+      "file": "cameras/TouchHD01.mp4",
+      "frames": 150
+    },
+    {
+      "file": "cameras/TeamHD02.mp4",
+      "frames": 150
+    },
+    {
+      "file": "cameras/TeamHD03.mp4",
+      "frames": 150
+    },
+    {
+      "file": "cameras/TeamHD04.mp4",
+      "frames": 150
+    },
+    {
+      "file": "cameras/TeamHD05.mp4",
+      "frames": 150
+    },
+    {
+      "file": "cameras/SeatHD06.mp4",
+      "frames": 150
+    },
+    {
+      "file": "cameras/TeamHD07.mp4",
+      "frames": 150
+    },
+    {
+      "file": "cameras/TeamHD08.mp4",
+      "frames": 150
+    },
+    {
+      "file": "cameras/TeamHD09.mp4",
+      "frames": 150
+    },
+    {
+      "file": "cameras/LitHD10.mp4",
+      "frames": 150
+    },
+    {
+      "file": "cameras/Fixed11.mp4",
+      "frames": 150
+    },
+    {
+      "file": "cameras/HD12Reach.mp4",
+      "frames": 127
+    }
+  ]
+}
