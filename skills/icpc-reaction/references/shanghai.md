@@ -6,7 +6,7 @@
 
 从**完整仓库根目录**运行。先装工具依赖，确保 FFmpeg 可用。输入文件保留原名。输出目录使用新路径。
 
-**1. 从 5 段原始录像重剪母版。** 复用片头、动态过题进度和字幕的 25 层 PNG，按 `titles/graph.txt` 剪画面和混音。文件名校验基准为 `master.mp4`。
+**1. 从 5 段原始录像重剪母版。** 复用片头、动态过题进度和字幕的 25 层 PNG，按 `titles/graph.txt` 剪画面和混音。文件内容校验基准为 `master.mp4`。
 
 ```bash
 python -m pip install -r skills/icpc-reaction/scripts/requirements.txt
@@ -21,7 +21,7 @@ python skills/icpc-reaction/scripts/reaction.py replay runs/entry examples/Shang
 python skills/icpc-reaction/scripts/reaction.py audit runs/entry --joins
 ```
 
-可换用另外两组对应文件。每组分配新任务目录。演示配置用后续 Shortcast 复盘原片，保留的是部分预制身份图。第 11 段使用压缩过的 ID 预览。它能回放旧版，无法保证相同模型输出。
+可换用另外两组对应文件。每组分配新任务目录。第 11 段 audit 所示 F17 是演示配置规划的接缝，不能据此推断历史推理的接缝位置。演示配置用后续 Shortcast 复盘原片，保留的是部分预制身份图。第 11 段使用压缩过的 ID 预览。它能回放旧版，无法保证相同模型输出。
 
 | demo | 原片 segments | 已选镜头 cameras | offset | 内容 |
 |---|---|---|---:|---|
@@ -58,11 +58,6 @@ python skills/icpc-reaction/scripts/assemble.py examples/Shanghai-Case/assembly.
 |---|---|
 | R/user_team.png | 用户提供的 2720×1530 透明三人图，左红、后蓝、右黄。原片的主参考。透明通道只有前景，三个人还要分别编号。 |
 | R/sheet_black.png | 黑底多姿态表，原图按蓝、黄、红排列，上排抱臂，下排手放低。完整身体适合站姿和伸手镜头。 |
-| R/character_sheet.png、R/dragons.png | 前期设定和最早的角色原图，保留用来比较表情与动作。 |
-| R/teamModelIn.png、R/sheet_front.png、R/sheet_angled.png | 512×288 的参考布局与姿态试验。检查轮廓、朝向、手和前后关系。 |
-| R/ref1.png、R/ref3.png、R/ref_black.png、R/ref_black2.png、R/ref_arranged.png、R/ids_black.png | 单人、多人、黑底及排位试验，含一张身份色示例。使用身份图时核对对应关系。 |
-| R/glasses.png | 早期遮挡穿帮用的蓝框眼镜贴图。定稿采用重制的镜头。 |
-| C/camera-original.png、C/trial/ | 最初的实拍截图、三张场景参考试验和早期手工编排的 3D 试片。与 SCAIL-2 定稿分开。 |
 
 Shortcast 示例从黑底表裁单人。像素框 [左,上,宽,高] 分别为蓝 [460,65,450,700]、黄 [1130,65,450,700]、红 [1810,65,450,700]。在新素材上重新测量。原制作脚本第 9 段三人镜头另用了上排红 [1846,98,372,640]，第 10 段使用下排红 [1842,816,390,652] 和黄 [1166,816,390,652]，蓝仍取三人图。颜色不同的身体部件容易使身份色混淆，务必另看掩码。
 
@@ -85,4 +80,4 @@ Shortcast 示例从黑底表裁单人。像素框 [左,上,宽,高] 分别为蓝
 | 11 | 100 | 0 红黄，109 红蓝黄 | Fixed11 | 末 41 帧蓝色入场，先看左上角 |
 | 12 | 110 | 0 红蓝黄 | HD12Reach | 前臂横跨、遮挡、撤回 |
 
-原成片用定制脚本生成并做局部后期。当前可运行代码来自之后的 Shortcast 0.1.2。旧的 `teamids_v2.mkv`、`track12reach.mkv` 及部分逐镜掩码未找回，不能保证从权重重新生成十二段时逐帧一致。有完整定稿、原片、全部选片、部分 ID 和审片对照，可以不经推理复原剪辑和回贴。
+原成片用定制脚本生成并做局部后期。当前可运行代码来自之后的 Shortcast 0.1.2。旧的 `teamids_v2.mkv`、`track12reach.mkv` 及部分逐镜掩码未找回，不能保证从权重重新生成十二段时逐帧一致。有完整定稿、原片、全部选片、演示所需的部分 ID，失败样片和未选参考图未收录，可以不经推理复原剪辑和回贴。

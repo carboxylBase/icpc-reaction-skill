@@ -14,7 +14,7 @@
 
 ## 运行环境
 
-本地工具用 Python 3.10+、NumPy、OpenCV 及包含 libx264、FFV1、AAC 的 FFmpeg。使用独立 Python 环境。安装 FFmpeg 并加到 PATH，或将环境变量 `FFMPEG` 设为可执行文件的完整路径。无桌面环境可只安装 numpy 和 opencv-python-headless，使用手填框或预制掩码。避免同时装两种 OpenCV。
+本地工具用 Python 3.10+、NumPy、OpenCV 及包含 libx264、FFV1、AAC 的 FFmpeg。使用独立 Python 环境。如果 PowerShell 管道中的中文乱码，设置 `$env:PYTHONIOENCODING="utf-8"`。安装 FFmpeg 并加到 PATH，或将环境变量 `FFMPEG` 设为可执行文件的完整路径。无桌面环境可只安装 numpy 和 opencv-python-headless，使用手填框或预制掩码。避免同时装两种 OpenCV。
 
 ```bash
 python -m pip install -r scripts/requirements.txt
