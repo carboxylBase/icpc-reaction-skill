@@ -48,7 +48,7 @@ python scripts/reaction.py probe work/shot.mp4
 若角色在第 115–137 帧抬手，在配置顶层加入如下字段。事件把动作文字加到相交的生成窗口，无法精确指定每一帧。
 
 ```json
-"events": [{"start": 115, "end": 138, "text": "The golden character touches its head once and lowers its hand."}]
+{"events": [{"start": 115, "end": 138, "text": "The golden character touches its head once and lowers its hand."}]}
 ```
 
 ## 准备和审查
