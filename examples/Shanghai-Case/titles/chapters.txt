@@ -1,0 +1,28 @@
+;FFMETADATA1
+title=2026 ICPC 上海站 | 练球湖一队 · 五题集锦
+comment=西北工业大学  ·  D C L H K
+[CHAPTER]
+TIMEBASE=1/30
+START=0
+END=483
+title=1  ·  D 题
+[CHAPTER]
+TIMEBASE=1/30
+START=483
+END=1101
+title=2  ·  C 题
+[CHAPTER]
+TIMEBASE=1/30
+START=1101
+END=1580
+title=3  ·  L 题
+[CHAPTER]
+TIMEBASE=1/30
+START=1580
+END=2445
+title=4  ·  H 题
+[CHAPTER]
+TIMEBASE=1/30
+START=2445
+END=3554
+title=5  ·  K 题
