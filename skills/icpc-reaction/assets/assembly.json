@@ -1,0 +1,9 @@
+{
+  "master": "master.mp4",
+  "roi": [40, 194, 1000, 562],
+  "fade_intervals": 0,
+  "clips": [
+    {"file": "camera/01.mp4", "frames": 150},
+    {"file": "camera/02.mp4", "frames": 127}
+  ]
+}

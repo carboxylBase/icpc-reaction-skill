@@ -1,0 +1,33 @@
+{
+  "source": "shot.mp4",
+  "roi": [0, 0, 1280, 720],
+  "start": 0,
+  "frames": 41,
+  "width": 1024,
+  "height": 576,
+  "anchor": 35,
+  "strategy": "auto",
+  "steps": 6,
+  "seed": 9216,
+  "prompt": "Fixed camera, preserve the room and bystanders. Replace the marked people with smooth three-dimensional creatures. Keep gesture timing, rounded shapes, soft shadows and glossy eyes.",
+  "actors": [
+    {
+      "id": "amber",
+      "description": "A round golden creature in the foreground",
+      "slot": "blue",
+      "color": "#F5CE55",
+      "reference": "amber.png",
+      "box": [0.52, 0.3, 0.34, 0.7],
+      "layer": 1
+    },
+    {
+      "id": "sky",
+      "description": "A smaller powder blue creature in the back",
+      "slot": "red",
+      "color": "#77A7C9",
+      "reference": "sky.png",
+      "box": [0.10, 0.12, 0.32, 0.68],
+      "layer": 0
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "ICPC Reaction"
+  short_description: "从过题录像和角色参考图制作赛场反应视频，检查串色、露人和动作衔接"
+  default_prompt: "使用 $icpc-reaction 检查我的比赛录像和角色图，规划镜头，先做一段可复核的小样并保留原声与计分板。"
